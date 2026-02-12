@@ -1,0 +1,1 @@
+﻿SELECT MIN([CoutOfStudents]) AS [MIN], MAX([CoutOfStudents]) AS [MAX] FROM Groups

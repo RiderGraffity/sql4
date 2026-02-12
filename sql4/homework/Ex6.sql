@@ -1,0 +1,1 @@
+﻿SELECT AVG([Salary]) AS AWG_OF_SALLARY FROM Teachers WHERE [Position] = N'Computer Science'

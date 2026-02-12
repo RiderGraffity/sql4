@@ -1,0 +1,6 @@
+﻿CREATE TABLE GroupsLectures (
+    Id INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+    GroupId INT NOT NULL FOREIGN KEY (GroupId) REFERENCES Groups([Id]),
+    LectureId INT NOT NULL FOREIGN KEY (LectureId) REFERENCES Lectures([Id]),
+
+);

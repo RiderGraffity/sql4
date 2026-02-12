@@ -1,0 +1,2 @@
+﻿SELECT F.Name AS NAME_OF_FACULTAT,COUNT(*) AS COUT_OF_FAC FROM Faculties F JOIN Departments D ON F.Id = D.Id
+GROUP BY F.Name
